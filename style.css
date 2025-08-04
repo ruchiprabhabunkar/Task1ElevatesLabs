@@ -1,0 +1,192 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.logoContainer {
+  align-self: center;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding-inline: 30px;
+  padding-block: 15px;
+}
+.navLinks {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+.subLinks {
+  display: flex;
+  list-style: none;
+  align-items: center;
+  gap: 20px;
+  color: black;
+  flex-wrap: wrap;
+}
+a {
+  text-decoration: none;
+  color: black;
+}
+.btn {
+  padding-inline: 35px;
+  padding-block: 16px;
+  background-color: black;
+  color: white;
+  border-radius: 4px;
+  border: none;
+}
+.HeroSection {
+  background-color: #f4f6f5;
+  display: flex;
+  flex-wrap: wrap;
+  padding-inline: 30px;
+  margin-inline: 50px;
+  margin-block: 40px;
+  justify-content: space-around;
+  border-radius: 40px;
+}
+.heroPart1 {
+  padding-block: 30px;
+}
+.heroImg {
+  padding-top: 30px;
+  width: 100%;
+  height: 100%;
+}
+.HeroHeading1 {
+  font-size: 4rem;
+  font-weight: 900;
+}
+.HeroHeading2 {
+  margin-block: 30px;
+  font-size: 20px;
+  font-weight: normal;
+}
+.HeroHeading1:first-child {
+  background-color: #ffff;
+}
+.HeroHeading1:nth-child(3) {
+  background-color: #ebd96b;
+}
+
+.FooterContainer {
+  display: flex;
+  flex-wrap: wrap;
+  grid-template-columns: repeat(4, 1fr);
+  padding: 20px 50px;
+  gap: 30px;
+}
+.FooterContainer li {
+  list-style-type: none;
+  margin: 15px;
+}
+
+.subscribe-btn {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  padding-block: 15px;
+}
+.subscibBtn {
+  background-color: black;
+  color: white;
+  padding-inline: 10px;
+  padding-block: 5px;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .navLinks {
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+  }
+
+  .subLinks {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .HeroSection {
+    flex-direction: column;
+    margin-inline: 20px;
+    padding-inline: 20px;
+    text-align: center;
+  }
+
+  .HeroHeading1 {
+    font-size: 3rem;
+  }
+
+  .HeroHeading2 {
+    font-size: 16px;
+  }
+
+  .heroPart2 img {
+    width: 100%;
+    height: auto;
+  }
+
+  .FooterContainer {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px 20px;
+  }
+
+  .subscribe-btn {
+    flex-direction: column;
+  }
+
+  .subscribe-btn input {
+    width: 100%;
+  }
+
+  .subscribe-btn button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .HeroHeading1 {
+    font-size: 2.2rem;
+  }
+
+  .HeroHeading2 {
+    font-size: 14px;
+  }
+
+  .btn {
+    padding-inline: 25px;
+    padding-block: 12px;
+    font-size: 14px;
+  }
+
+  .FooterContainer {
+    gap: 15px;
+  }
+
+  .FooterContainer ul,
+  .FooterContainer div {
+    width: 100%;
+  }
+  .subscribe-btn {
+    gap: 10px;
+  }
+  input[type="email"] {
+    padding: 10px;
+    font-size: 14px;
+  }
+}
